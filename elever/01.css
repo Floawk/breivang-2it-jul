@@ -3,5 +3,15 @@
    Plassen er 56 x 56 piksler. */
 
 .pynt-01 {
-
+  border-radius: 56px;
+  background: radial-gradient(
+    circle at 40% 30%,
+    rgb(225 75 90) 0%,
+    rgb(185 40 60) 45%,
+    rgb(110 20 30) 100%
+  );
+  box-shadow:
+    inset -5px -5px 10px rgb(0 0 0 / 0.35),
+    0 10px 10px -5px rgb(0 0 0 / 0.5),
+    0 5px 5px -1px rgb(0 0 0 / 0.3);
 }
