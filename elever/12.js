@@ -6,17 +6,17 @@
 leggTil({
   nr: 12,
   navn: "Theo",    // Fornavn eller kallenavn. Ikke etternavn (personvern).
-  hilsen: "CHRISTMAS!!!",  // Kort julehilsen, maks 40 tegn
+  hilsen: "god jul, og godt nyttår",  // Kort julehilsen, maks 40 tegn
   piksler: [
-    "pppppppppp",
-    "ppspppppsp",
-    "ppppsppppp",
-    "pppppspppp",
-    "ppppppsppp",
-    "pppppppspp",
-    "pppsppppsp",
-    "pppssssssp",
-    "pppppppppp",
-    "pssssssssp"
+    "lllsssslll",
+    "lllsssslll",
+    "llssssssll",
+    "lshshhshsl",
+    "lshhhooool",
+    "llrrrrrrll",
+    "brbhhshbbb",
+    "rshhhhhhsl",
+    "lshhhshhsl",
+    "llssssssll"
   ]
 });
