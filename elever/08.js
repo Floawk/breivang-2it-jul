@@ -3,20 +3,21 @@
 // Fargekoder: . tom   r rød   g grønn   m mørkegrønn   h hvit   y gul
 //             b brun  s svart  l blå    o oransje      p rosa   a grå
 
-leggTil({
+leggTil ({
   nr: 8,
-  navn: "",    // Fornavn eller kallenavn. Ikke etternavn (personvern).
-  hilsen: "",  // Kort julehilsen, maks 40 tegn
-  piksler: [
-    "..........",
-    "..........",
-    "..........",
-    "..........",
-    "..........",
-    "..........",
-    "..........",
-    "..........",
-    "..........",
-    ".........."
-  ]
+  navn: "Leila",    // Fornavn eller kallenavn. Ikke etternavn (personvern).
+  hilsen: "God jul og godt nyttår",  // Kort julehilsen, maks 40 tegn
+  piksler: [ 
+  "...bbbb...",
+  "..bhbbhb..",
+  "..bbbbbb..",
+  "...bggb...",
+  "b..bbbb..b",
+  ".b.bbbb.b.",
+  "..brbbrb..",
+  "...bbbb...",
+  "..bb..bb..",
+  "..bb..bb.."
+]
 });
+

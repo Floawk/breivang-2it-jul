@@ -2,5 +2,17 @@
    Regel: bruk bare .pynt-08 i denne filen (også ::before og ::after).
    Plassen er 56 x 56 piksler. */
 
-.pynt-08 {
+.pynt-08 { 
+  background: #ffd60a;
+  border-radius: 50%;
+  animation: blink-08 2s infinite alternate;
 }
+
+@keyframes blink-08 {
+  from { box-shadow: 0 0 4px green; }
+  to   { box-shadow: 0 0 25px blue; }
+  from { background: green; }
+  to   { background: blue}
+
+}
+
