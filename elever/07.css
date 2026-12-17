@@ -3,4 +3,12 @@
    Plassen er 56 x 56 piksler. */
 
 .pynt-07 {
+   width: 56px;
+   height: 56px;
+   background-color: green;
+   border-radius: 50%;
+
+   background-image: 
+      linear-gradient(90deg, red, orange);
+
 }
