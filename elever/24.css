@@ -1,6 +1,31 @@
-/* Pynt for nr 24.
-   Regel: bruk bare .pynt-24 i denne filen (også ::before og ::after).
-   Plassen er 56 x 56 piksler. */
-
 .pynt-24 {
+  width: 54px;
+  height: 54px;
+  background:
+    repeating-linear-gradient(60deg, #f0f 0 3px, transparent 3px 6px),
+    conic-gradient(from 180deg, #0ff, #f0f, #ff0, #0ff);
+  clip-path: polygon(
+    50% 0%, 65% 25%, 100% 20%, 80% 45%,
+    95% 70%, 60% 60%, 50% 100%, 40% 60%,
+    5% 70%, 20% 45%, 0% 20%, 35% 25%
+  );
+  position: relative;
+  transform-origin: top center;
+  animation: swing 2s ease-in-out infinite, spin 6s linear infinite;
+  filter: drop-shadow(0 0 10px #f0f);
+}
+.pynt-24::before {
+  content: "";
+ s position: absolute;
+  inset: 6px;
+  background: #000;
+  clip-path: polygon(50% 10%, 90% 50%, 50% 90%, 10% 50%);
+  opacity: 0.5;
+}
+@keyframes swing {
+  0%, 100% { transform: rotate(-12deg); }
+  50% { transform: rotate(12deg); }
+}
+@keyframes spin {
+  to { filter: hue-rotate(360deg) drop-shadow(0 0 10px #0ff); }
 }
