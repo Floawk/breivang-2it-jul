@@ -16,7 +16,7 @@
 }
 .pynt-24::before {
   content: "";
- s position: absolute;
+  position: absolute;
   inset: 6px;
   background: #000;
   clip-path: polygon(50% 10%, 90% 50%, 50% 90%, 10% 50%);
