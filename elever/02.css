@@ -3,4 +3,33 @@
    Plassen er 56 x 56 piksler. */
 
 .pynt-02 {
+   border-radius:  50%;
+   background-image:
+      radial-gradient(circle at 22% 21%, #ffffff77 1px, transparent)
+   ;
+
+   animation: TACo-02;
+   animation-duration: 9s;
+   animation-timing-function: cubic-bezier(0.6, -0.28, 0.735, 0.045);
+   animation-play-state: running;
+   animation-iteration-count: infinite;
+}
+
+@keyframes TACo-02 {
+   0% {
+      background-color: #ff0000;
+      box-shadow: 0 0 10px #ff0000;
+   }
+   33% {
+      background-color: #00ff00;
+      box-shadow: 0 0 10px #00ff00;
+   }
+   66% {
+      background-color: #0000ff;
+      box-shadow: 0 0 10px #0000ff;
+   }
+   100% {
+      background-color: #ff0000;
+      box-shadow: 0 0 10px #ff0000;
+   }
 }
