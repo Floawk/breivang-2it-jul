@@ -3,4 +3,6 @@
    Plassen er 56 x 56 piksler. */
 
 .pynt-10 {
+   background-color: #00d9ff;
+   border-radius: 50%;
 }
