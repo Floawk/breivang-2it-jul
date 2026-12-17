@@ -19,7 +19,7 @@
 leggTil({
   nr: 2,
   navn: "TACo",    // Fornavn eller kallenavn. Ikke etternavn (personvern).
-  hilsen: "48 6F 64 20 6A 75 6C 20 3A 29",  // Kort julehilsen, maks 40 tegn
+  hilsen: "47 6F 64 20 6A 75 6C 20 3A 29",  // Kort julehilsen, maks 40 tegn
   piksler: [
     "hlllyllhll",
     "lllyyyolll",
