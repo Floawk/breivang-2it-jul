@@ -9,6 +9,31 @@
    border-radius: 50%;
 
    background-image: 
-      linear-gradient(90deg, red, orange);
+      linear-gradient(30deg, red, rgb(255, 100, 100), white);
 
+   animation: blink-7 0.7s infinite alternate;
+}
+
+.pynt-07::before {
+   content: "";
+   position: absolute;
+   display: block;
+
+   width: 56px;
+   height: 56px;
+   border-radius: 50%;
+
+   background: repeating-linear-gradient(
+      345deg,
+      transparent 2px,
+      transparent 12px,
+      #087a3b 12px,
+      #a8e6a3 16px,
+      #087a3b 20px
+   );
+}
+
+@keyframes blink-7 {
+   from { box-shadow: 0 0 4px yellow; }
+   to   { box-shadow: 0 0 25px orange; }
 }
