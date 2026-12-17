@@ -3,4 +3,16 @@
    Plassen er 56 x 56 piksler. */
 
 .pynt-16 {
+  border-radius: 50%;
+  animation: blink-16 1.3s infinite alternate;
 }
+
+@keyframes blink-16 {
+  from { box-shadow: 0 0 2px #972a2a;
+         background:
+         radial-gradient(circle at 40% 40%,rgb(255, 255, 255) 0%,rgb(216, 0, 0) 20% , #aa0000 50%,rgb(71, 0, 0) 100%, transparent 8px)  }
+  to   { box-shadow: 0 0 30px #ff3232;
+         background:
+         radial-gradient(circle at 40% 40%,rgb(255, 255, 255) 0%,rgb(216, 0, 0) 23% , #aa0000 50%,rgb(71, 0, 0) 100%, transparent 8px);}
+}
+
