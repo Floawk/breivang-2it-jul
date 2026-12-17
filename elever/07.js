@@ -5,18 +5,18 @@
 
 leggTil({
   nr: 7,
-  navn: "",    // Fornavn eller kallenavn. Ikke etternavn (personvern).
-  hilsen: "",  // Kort julehilsen, maks 40 tegn
+  navn: "Fabian",    // Fornavn eller kallenavn. Ikke etternavn (personvern).
+  hilsen: "''God Jul'' - Sun Tzu, The Art of War",  // Kort julehilsen, maks 40 tegn
   piksler: [
-    "..........",
-    "..........",
-    "..........",
-    "..........",
-    "..........",
-    "..........",
-    "..........",
-    "..........",
-    "..........",
-    ".........."
+    "gghmbbmhgg",
+    "ghmbbbbmhg",
+    "hmbyyyybmh",
+    "mbbbbbbbbm",
+    "mmppppppmm",
+    "mpsppppspm",
+    "mrpsppsprm",
+    "hpppppppph",
+    "ghpppppphg",
+    "gghmmmmhgg"
   ]
 });
