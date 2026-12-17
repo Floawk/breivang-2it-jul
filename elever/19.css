@@ -3,4 +3,23 @@
    Plassen er 56 x 56 piksler. */
 
 .pynt-19 {
+   width: 56px;
+   height: 56px;
+   background-color: rgb(221, 200, 7);
+   border-radius: 50%;
+
+   background-image:
+      radial-gradient(red 20%, transparent 15%),
+      radial-gradient(red 20%, transparent 10%);
+
+   background-position: 0 0,13px 19px;
+   background-size: 25px 25px;
+
+
+   animation: blink-19 1.4s infinite alternate;
+}
+
+@keyframes blink-19 {
+  from { box-shadow: 0 0 4px rgb(170, 148, 25); }
+  to   { box-shadow: 0 0 50px rgb(245, 17, 17); }
 }
